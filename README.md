@@ -1,4 +1,4 @@
-# 📚 study_site
+﻿# 📚 study_site
 
 > Um app de notas de estudo construído do zero em Python — pensado, modelado e refatorado enquanto aprendo.
 
@@ -12,13 +12,13 @@
 
 `study_site` é uma aplicação para organizar o conhecimento em três níveis: **Assuntos (Subjects)**, **Tópicos (Topics)** dentro desses assuntos, e **Notas (Notes)** dentro de cada tópico.
 
-Este projeto está **ativamente em construção** e é, antes de tudo, um exercício de aprendizado. Ele não nasceu de um framework pronto — cada decisão de modelagem, cada escolha de tipo de dado e cada camada de arquitetura é pensada e discutida deliberadamente, com o objetivo de entender o *porquê*, não apenas o *como*.
+Este projeto está **ativamente em construção** e é, antes de tudo, um exercício de aprendizado. Cada decisão de modelagem, cada escolha de tipo de dado e cada camada de arquitetura é pensada e discutida deliberadamente, com o objetivo de entender o *porquê*, não apenas o *como*.
 
 Também uso este projeto para entender como o **Django** funciona por baixo das suas abstrações. Para isso, implemento cada camada da aplicação do zero, desde a modelagem das entidades até a persistência dos dados. Escrever esse código à mão me ajuda a entender quais responsabilidades o Django assume e como suas abstrações simplificam o desenvolvimento.
 
 Se você acompanhar o histórico de commits, verá que o projeto evoluiu em etapas:
 
-1. Modelagem das entidades em Python puro (classes simples, sem framework).
+1. Modelagem das entidades em Python puro (classes simples).
 2. Implementação de operações CRUD **in-memory** para validar a lógica de negócio isoladamente.
 3. Modelagem do banco de dados relacional no MySQL Workbench.
 4. Início da construção da camada de **persistência**, utilizando o Repository Pattern para traduzir as operações Python para SQL.
