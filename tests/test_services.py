@@ -16,7 +16,6 @@ from services import (
     update_topic,
 )
 
-
 BASE_TIME = datetime(2024, 1, 1, tzinfo=timezone.utc)
 
 
