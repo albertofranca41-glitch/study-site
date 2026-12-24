@@ -1,9 +1,9 @@
 import os
+
 import mysql.connector
 from dotenv import load_dotenv
-from models import Subject
-from models import Topic
-from models import Note
+
+from models import Note, Subject, Topic
 
 # Carrega as variáveis definidas no arquivo .env
 load_dotenv()

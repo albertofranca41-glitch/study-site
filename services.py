@@ -1,21 +1,19 @@
 import uuid
 from datetime import datetime, timezone
 
-from models import Subject, Topic, Note
-from repositories import save_subject
-from repositories import find_subject as repository_find_subject
-from repositories import update_subject as repository_update_subject
-from repositories import delete_subject as repository_delete_subject
-from repositories import save_topic
-from repositories import find_topics_by_subject as repository_find_topics_by_subject
-from repositories import find_topic as repository_find_topic
-from repositories import update_topic as repository_update_topic
-from repositories import delete_topic as repository_delete_topic
-from repositories import save_note
-from repositories import find_notes_by_topic as repository_find_notes_by_topic
-from repositories import find_note as repository_find_note
-from repositories import update_note as repository_update_note
+from models import Note, Subject, Topic
 from repositories import delete_note as repository_delete_note
+from repositories import delete_subject as repository_delete_subject
+from repositories import delete_topic as repository_delete_topic
+from repositories import find_note as repository_find_note
+from repositories import find_notes_by_topic as repository_find_notes_by_topic
+from repositories import find_subject as repository_find_subject
+from repositories import find_topic as repository_find_topic
+from repositories import find_topics_by_subject as repository_find_topics_by_subject
+from repositories import save_note, save_subject, save_topic
+from repositories import update_note as repository_update_note
+from repositories import update_subject as repository_update_subject
+from repositories import update_topic as repository_update_topic
 
 # ===========================================
 #   READ
