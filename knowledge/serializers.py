@@ -19,3 +19,6 @@ class NoteSerializer(serializers.ModelSerializer):
     class Meta:
         model = Note
         fields = '__all__'
+        
+class NestedNoteSerializer(NoteSerializer):
+    topic = serializers.PrimaryKeyRelatedField(read_only=True)
